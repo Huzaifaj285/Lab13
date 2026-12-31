@@ -15,7 +15,7 @@ C# console application demonstrating two design patterns from the SMT course:
 
 ```
 Lab13/
-├── Lab13.sln
+├── Lab13.slnx
 ├── Lab13.csproj
 ├── Program.cs      # Singleton + Facade examples
 ├── README.md
